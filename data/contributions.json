@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-12 05:27 UTC",
+  "generated": "2026-11-16 08:26 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -226,6 +226,30 @@
       "opened": "2026-11-12",
       "closed": null,
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17782"
+    },
+    {
+      "number": 17799,
+      "title": "Add CVE-2020-11651 - SaltStack Salt < 2019.2.4/3000.2 - Authentication Bypass Root Key Disclosure",
+      "state": "open",
+      "opened": "2026-11-12",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17799"
+    },
+    {
+      "number": 17861,
+      "title": "Add CVE-2026-59822 - LiteLLM < 1.84.0 - MCP Authentication Bypass [KEV]",
+      "state": "open",
+      "opened": "2026-11-16",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17861"
+    },
+    {
+      "number": 17862,
+      "title": "Add CVE-2023-22894 - Strapi <= 4.7.1 - Private Field Filtering Information Disclosure [KEV]",
+      "state": "open",
+      "opened": "2026-11-16",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17862"
     }
   ]
 }
