@@ -245,8 +245,8 @@ def render_readme(prs, templates, generated):
         "",
         table(["Metric", "Value"], [
             ["Templates merged upstream", f"**{len(templates)}**"],
-            ["Critical / High severity",
-             f"{severities['critical']} / {severities['high']}"],
+            [" / ".join(s.capitalize() for s in SEVERITY_ORDER if severities[s]) + " severity",
+             " / ".join(str(severities[s]) for s in SEVERITY_ORDER if severities[s])],
             ["CVE years covered",
              f"{min(y for y in years if y != 'non-CVE')}–{max(y for y in years if y != 'non-CVE')}"
              if any(y != "non-CVE" for y in years) else "n/a"],

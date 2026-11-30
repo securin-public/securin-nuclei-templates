@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-16 08:26 UTC",
+  "generated": "2026-11-30 07:51 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -136,6 +136,51 @@
       "submitted": "2026-10-27",
       "merged": "2026-10-29",
       "path": "templates/2026/2026-10-29/CVE-2023-54335.yaml"
+    },
+    {
+      "id": "CVE-2020-11652",
+      "name": "SaltStack Salt < 2019.2.4/3000.2 - Directory Traversal Arbitrary File Read",
+      "author": "Securin",
+      "severity": "medium",
+      "cvss": 6.5,
+      "cwe": "CWE-22",
+      "vendor": "saltstack",
+      "product": "salt",
+      "upstream_path": "javascript/cves/2020/CVE-2020-11652.yaml",
+      "pr": 18047,
+      "submitted": "2026-11-23",
+      "merged": "2026-11-24",
+      "path": "templates/2026/2026-11-24/CVE-2020-11652.yaml"
+    },
+    {
+      "id": "CVE-2026-67279",
+      "name": "MikroTik RouterOS SSH - Pre-Authentication Rekey State Bypass",
+      "author": "Securin",
+      "severity": "medium",
+      "cvss": 6.5,
+      "cwe": "CWE-841",
+      "vendor": "mikrotik",
+      "product": "routeros",
+      "upstream_path": "code/cves/2026/CVE-2026-67279.yaml",
+      "pr": 18050,
+      "submitted": "2026-11-23",
+      "merged": "2026-11-24",
+      "path": "templates/2026/2026-11-24/CVE-2026-67279.yaml"
+    },
+    {
+      "id": "CVE-2026-114713",
+      "name": "UnrealIRCd - Command Injection",
+      "author": "Securin",
+      "severity": "high",
+      "cvss": 8.6,
+      "cwe": "CWE-140",
+      "vendor": "unrealircd",
+      "product": "unrealircd",
+      "upstream_path": "network/cves/2026/CVE-2026-114713.yaml",
+      "pr": 18072,
+      "submitted": "2026-11-24",
+      "merged": "2026-11-25",
+      "path": "templates/2026/2026-11-25/CVE-2026-114713.yaml"
     }
   ],
   "pull_requests": [
@@ -220,22 +265,6 @@
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17607"
     },
     {
-      "number": 17782,
-      "title": "Add CVE-2026-48356 - Adobe Commerce/Magento <= 2.4.8-p5 - Unauthenticated Arbitrary File Upload",
-      "state": "open",
-      "opened": "2026-11-12",
-      "closed": null,
-      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17782"
-    },
-    {
-      "number": 17799,
-      "title": "Add CVE-2020-11651 - SaltStack Salt < 2019.2.4/3000.2 - Authentication Bypass Root Key Disclosure",
-      "state": "open",
-      "opened": "2026-11-12",
-      "closed": null,
-      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17799"
-    },
-    {
       "number": 17861,
       "title": "Add CVE-2026-59822 - LiteLLM < 1.84.0 - MCP Authentication Bypass [KEV]",
       "state": "open",
@@ -250,6 +279,46 @@
       "opened": "2026-11-16",
       "closed": null,
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17862"
+    },
+    {
+      "number": 17966,
+      "title": "Add CVE-2018-14847 - MikroTik RouterOS <= 6.42 - WinBox Unauthenticated Directory Traversal",
+      "state": "open",
+      "opened": "2026-11-19",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17966"
+    },
+    {
+      "number": 18047,
+      "title": "Add CVE-2020-11652 - SaltStack Salt < 2019.2.4/3000.2 - Directory Traversal Arbitrary File Read",
+      "state": "merged",
+      "opened": "2026-11-23",
+      "closed": "2026-11-24",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18047"
+    },
+    {
+      "number": 18048,
+      "title": "Add CVE-2019-1003029 - Jenkins Script Security Plugin <=1.53 - Sandbox Bypass via Script Instantiation",
+      "state": "open",
+      "opened": "2026-11-23",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18048"
+    },
+    {
+      "number": 18050,
+      "title": "Add CVE-2026-67279 - MikroTik RouterOS SSH - Pre-Authentication Rekey State Bypass",
+      "state": "merged",
+      "opened": "2026-11-23",
+      "closed": "2026-11-24",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18050"
+    },
+    {
+      "number": 18072,
+      "title": "Add CVE-2026-114713 - UnrealIRCd 6.0.0-6.2.7 - labeled-response Label Tag Delimiter Injection",
+      "state": "merged",
+      "opened": "2026-11-24",
+      "closed": "2026-11-25",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18072"
     }
   ]
 }

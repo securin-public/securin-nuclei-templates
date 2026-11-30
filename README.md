@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-9-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-7-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-6-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
+  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-12-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-7-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-6-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
 </p>
 
 ---
@@ -29,8 +29,8 @@ This repository is a curated record of those contributions. Each file is an exac
 
 | Metric | Value |
 |---|---|
-| Templates merged upstream | **9** |
-| Critical / High severity | 7 / 2 |
+| Templates merged upstream | **12** |
+| Critical / High / Medium severity | 7 / 3 / 2 |
 | CVE years covered | 2010–2026 |
 | Pull requests in review | 6 |
 
@@ -38,6 +38,9 @@ This repository is a curated record of those contributions. Each file is an exac
 
 | CVE | Title | Severity | CVSS | Merged | Upstream PR |
 |---|---|---|---|---|---|
+| [**CVE-2026-114713**](templates/2026/2026-11-25/CVE-2026-114713.yaml) | UnrealIRCd - Command Injection | ![high](https://img.shields.io/badge/-high-E05D44?style=flat-square) | 8.6 | 2026-11-25 | [#18072](https://github.com/projectdiscovery/nuclei-templates/pull/18072) |
+| [**CVE-2026-67279**](templates/2026/2026-11-24/CVE-2026-67279.yaml) | MikroTik RouterOS SSH - Pre-Authentication Rekey State Bypass | ![medium](https://img.shields.io/badge/-medium-DFB317?style=flat-square) | 6.5 | 2026-11-24 | [#18050](https://github.com/projectdiscovery/nuclei-templates/pull/18050) |
+| [**CVE-2020-11652**](templates/2026/2026-11-24/CVE-2020-11652.yaml) | SaltStack Salt < 2019.2.4/3000.2 - Directory Traversal Arbitrary File Read | ![medium](https://img.shields.io/badge/-medium-DFB317?style=flat-square) | 6.5 | 2026-11-24 | [#18047](https://github.com/projectdiscovery/nuclei-templates/pull/18047) |
 | [**CVE-2023-54335**](templates/2026/2026-10-29/CVE-2023-54335.yaml) | eXtplorer <= 2.1.14 - Authentication Bypass | ![critical](https://img.shields.io/badge/-critical-8B0000?style=flat-square) | 9.8 | 2026-10-29 | [#17587](https://github.com/projectdiscovery/nuclei-templates/pull/17587) |
 | [**CVE-2023-31719**](templates/2026/2026-10-29/CVE-2023-31719.yaml) | FUXA <= 1.1.12 - Unauthenticated SQL Injection | ![critical](https://img.shields.io/badge/-critical-8B0000?style=flat-square) | 9.8 | 2026-10-29 | [#17588](https://github.com/projectdiscovery/nuclei-templates/pull/17588) |
 | [**CVE-2026-24898**](templates/2026/2026-10-28/CVE-2026-24898.yaml) | OpenEMR < 8.0.0 - MedEx Callback Unauthenticated Token Disclosure | ![critical](https://img.shields.io/badge/-critical-8B0000?style=flat-square) | 10 | 2026-10-28 | [#17589](https://github.com/projectdiscovery/nuclei-templates/pull/17589) |
@@ -56,10 +59,10 @@ Submitted upstream and awaiting maintainer review.
 |---|---|---|
 | [#17590](https://github.com/projectdiscovery/nuclei-templates/pull/17590) | CVE-2025-50201 - WeGIA < 3.4.2 - Unauthenticated OS Command Injection | 2026-10-27 |
 | [#17607](https://github.com/projectdiscovery/nuclei-templates/pull/17607) | CVE-2019-1003005 - Jenkins Script Security Plugin <=1.50 - Sandbox Bypass via AST Transforms | 2026-10-30 |
-| [#17782](https://github.com/projectdiscovery/nuclei-templates/pull/17782) | CVE-2026-48356 - Adobe Commerce/Magento <= 2.4.8-p5 - Unauthenticated Arbitrary File Upload | 2026-11-12 |
-| [#17799](https://github.com/projectdiscovery/nuclei-templates/pull/17799) | CVE-2020-11651 - SaltStack Salt < 2019.2.4/3000.2 - Authentication Bypass Root Key Disclosure | 2026-11-12 |
 | [#17861](https://github.com/projectdiscovery/nuclei-templates/pull/17861) | CVE-2026-59822 - LiteLLM < 1.84.0 - MCP Authentication Bypass [KEV] | 2026-11-16 |
 | [#17862](https://github.com/projectdiscovery/nuclei-templates/pull/17862) | CVE-2023-22894 - Strapi <= 4.7.1 - Private Field Filtering Information Disclosure [KEV] | 2026-11-16 |
+| [#17966](https://github.com/projectdiscovery/nuclei-templates/pull/17966) | CVE-2018-14847 - MikroTik RouterOS <= 6.42 - WinBox Unauthenticated Directory Traversal | 2026-11-19 |
+| [#18048](https://github.com/projectdiscovery/nuclei-templates/pull/18048) | CVE-2019-1003029 - Jenkins Script Security Plugin <=1.53 - Sandbox Bypass via Script Instantiation | 2026-11-23 |
 
 ## Usage
 
@@ -93,4 +96,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-11-16 08:26 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-11-30 07:51 UTC</sub></p>
