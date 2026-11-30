@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 10:47 UTC",
+  "generated": "2026-11-30 10:52 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -343,6 +343,14 @@
       "opened": "2026-11-30",
       "closed": null,
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18163"
+    },
+    {
+      "number": 18164,
+      "title": "Add CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass",
+      "state": "open",
+      "opened": "2026-11-30",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18164"
     }
   ]
 }

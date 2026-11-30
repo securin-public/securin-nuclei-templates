@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-12-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-7-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-9-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
+  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-12-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-7-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-10-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
 </p>
 
 ---
@@ -32,7 +32,7 @@ This repository is a curated record of those contributions. Each file is an exac
 | Templates merged upstream | **12** |
 | Critical / High / Medium severity | 7 / 3 / 2 |
 | CVE years covered | 2010–2026 |
-| Pull requests in review | 9 |
+| Pull requests in review | 10 |
 
 ## Templates
 
@@ -66,6 +66,7 @@ Submitted upstream and awaiting maintainer review.
 | [#18161](https://github.com/projectdiscovery/nuclei-templates/pull/18161) | CVE-2012-0391 - Apache Struts 2 < 2.2.3.1 - ExceptionDelegator OGNL Injection | 2026-11-30 |
 | [#18162](https://github.com/projectdiscovery/nuclei-templates/pull/18162) | CVE-2017-16651 - Roundcube Webmail < 1.3.3 - Authenticated Arbitrary File Disclosure | 2026-11-30 |
 | [#18163](https://github.com/projectdiscovery/nuclei-templates/pull/18163) | CVE-2018-5430 - TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion | 2026-11-30 |
+| [#18164](https://github.com/projectdiscovery/nuclei-templates/pull/18164) | CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass | 2026-11-30 |
 
 ## Usage
 
@@ -99,4 +100,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-11-30 10:47 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-11-30 10:52 UTC</sub></p>
