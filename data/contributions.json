@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 11:03 UTC",
+  "generated": "2026-11-30 12:05 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -319,14 +319,6 @@
       "opened": "2026-11-24",
       "closed": "2026-11-25",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18072"
-    },
-    {
-      "number": 18161,
-      "title": "Add CVE-2012-0391 - Apache Struts 2 < 2.2.3.1 - ExceptionDelegator OGNL Injection",
-      "state": "open",
-      "opened": "2026-11-30",
-      "closed": null,
-      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18161"
     },
     {
       "number": 18162,
