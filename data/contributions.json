@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 12:05 UTC",
+  "generated": "2026-12-09 05:18 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -181,6 +181,66 @@
       "submitted": "2026-11-24",
       "merged": "2026-11-25",
       "path": "templates/2026/2026-11-25/CVE-2026-114713.yaml"
+    },
+    {
+      "id": "CVE-2025-50201",
+      "name": "WeGIA < 3.4.2 - Unauthenticated OS Command Injection",
+      "author": "Securin",
+      "severity": "critical",
+      "cvss": 9.8,
+      "cwe": "CWE-78",
+      "vendor": "wegia",
+      "product": "wegia",
+      "upstream_path": "http/cves/2025/CVE-2025-50201.yaml",
+      "pr": 17590,
+      "submitted": "2026-10-27",
+      "merged": "2026-11-30",
+      "path": "templates/2026/2026-11-30/CVE-2025-50201.yaml"
+    },
+    {
+      "id": "CVE-2018-14667",
+      "name": "RichFaces 3.1.0-3.3.4 - Expression Language Injection (Remote Code Execution)",
+      "author": "Securin",
+      "severity": "critical",
+      "cvss": 9.8,
+      "cwe": "CWE-94",
+      "vendor": "redhat",
+      "product": "richfaces",
+      "upstream_path": "http/cves/2018/CVE-2018-14667.yaml",
+      "pr": 18166,
+      "submitted": "2026-11-30",
+      "merged": "2026-12-02",
+      "path": "templates/2026/2026-12-02/CVE-2018-14667.yaml"
+    },
+    {
+      "id": "CVE-2018-5430",
+      "name": "TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion",
+      "author": "Securin",
+      "severity": "high",
+      "cvss": 7.7,
+      "cwe": "CWE-22",
+      "vendor": "tibco",
+      "product": "jasperreports_server",
+      "upstream_path": "http/cves/2018/CVE-2018-5430.yaml",
+      "pr": 18163,
+      "submitted": "2026-11-30",
+      "merged": "2026-12-02",
+      "path": "templates/2026/2026-12-02/CVE-2018-5430.yaml"
+    },
+    {
+      "id": "CVE-2026-59822",
+      "name": "LiteLLM < 1.84.0 - MCP Authentication Bypass",
+      "author": "Securin",
+      "severity": "high",
+      "cvss": 8.2,
+      "cwe": "CWE-287",
+      "vendor": "berriai",
+      "product": "litellm",
+      "upstream_path": "http/cves/2026/CVE-2026-59822.yaml",
+      "pr": 17861,
+      "submitted": "2026-11-16",
+      "merged": "2026-12-02",
+      "path": "templates/2026/2026-12-02/CVE-2026-59822.yaml"
     }
   ],
   "pull_requests": [
@@ -251,9 +311,9 @@
     {
       "number": 17590,
       "title": "Add CVE-2025-50201 - WeGIA < 3.4.2 - Unauthenticated OS Command Injection",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-10-27",
-      "closed": null,
+      "closed": "2026-11-30",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17590"
     },
     {
@@ -267,18 +327,10 @@
     {
       "number": 17861,
       "title": "Add CVE-2026-59822 - LiteLLM < 1.84.0 - MCP Authentication Bypass [KEV]",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-11-16",
-      "closed": null,
+      "closed": "2026-12-02",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17861"
-    },
-    {
-      "number": 17862,
-      "title": "Add CVE-2023-22894 - Strapi <= 4.7.1 - Private Field Filtering Information Disclosure [KEV]",
-      "state": "open",
-      "opened": "2026-11-16",
-      "closed": null,
-      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/17862"
     },
     {
       "number": 17966,
@@ -331,9 +383,9 @@
     {
       "number": 18163,
       "title": "Add CVE-2018-5430 - TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-11-30",
-      "closed": null,
+      "closed": "2026-12-02",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18163"
     },
     {
@@ -347,10 +399,18 @@
     {
       "number": 18166,
       "title": "Add CVE-2018-14667 - RichFaces 3.X - Unauthenticated EL Injection Remote Code Execution",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-11-30",
-      "closed": null,
+      "closed": "2026-12-02",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18166"
+    },
+    {
+      "number": 18346,
+      "title": "Add CVE-2026-146604 - CRMEB 4.4.2-6.0.0 Unauthenticated SQL Injection",
+      "state": "open",
+      "opened": "2026-12-09",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18346"
     }
   ]
 }
