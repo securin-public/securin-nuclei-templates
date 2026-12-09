@@ -100,4 +100,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-09 05:18 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-09 09:31 UTC</sub></p>
