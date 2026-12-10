@@ -67,7 +67,7 @@ Submitted upstream and awaiting maintainer review.
 | [#18162](https://github.com/projectdiscovery/nuclei-templates/pull/18162) | CVE-2017-16651 - Roundcube Webmail < 1.3.3 - Authenticated Arbitrary File Disclosure | 2026-11-30 |
 | [#18164](https://github.com/projectdiscovery/nuclei-templates/pull/18164) | CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass | 2026-11-30 |
 | [#18346](https://github.com/projectdiscovery/nuclei-templates/pull/18346) | CVE-2026-146604 - CRMEB 4.4.2-6.0.0 Unauthenticated SQL Injection | 2026-12-09 |
-| [#18370](https://github.com/projectdiscovery/nuclei-templates/pull/18370) | CVE-2026-147791 - OpenL Studio < 7.0.0 Unauthenticated EL Injection RCE | 2026-12-10 |
+| [#18370](https://github.com/projectdiscovery/nuclei-templates/pull/18370) | CVE-2026-147791 - OpenL Studio < 7.0.0 - Unauthenticated Remote Code Execution via EL Injection | 2026-12-10 |
 | [#18371](https://github.com/projectdiscovery/nuclei-templates/pull/18371) | CVE-2026-146603 - CRMEB 4.4.2-6.0.0 Customer Service Login Authentication Bypass | 2026-12-10 |
 
 ## Usage
@@ -102,4 +102,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-10 08:38 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-10 10:47 UTC</sub></p>

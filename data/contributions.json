@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 08:38 UTC",
+  "generated": "2026-12-10 10:47 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -414,7 +414,7 @@
     },
     {
       "number": 18370,
-      "title": "Add CVE-2026-147791 - OpenL Studio < 7.0.0 Unauthenticated EL Injection RCE",
+      "title": "Add CVE-2026-147791 - OpenL Studio < 7.0.0 - Unauthenticated Remote Code Execution via EL Injection",
       "state": "open",
       "opened": "2026-12-10",
       "closed": null,
