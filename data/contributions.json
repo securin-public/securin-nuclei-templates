@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 06:10 UTC",
+  "generated": "2026-12-10 08:38 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -419,6 +419,14 @@
       "opened": "2026-12-10",
       "closed": null,
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18370"
+    },
+    {
+      "number": 18371,
+      "title": "Add CVE-2026-146603 - CRMEB 4.4.2-6.0.0 Customer Service Login Authentication Bypass",
+      "state": "open",
+      "opened": "2026-12-10",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18371"
     }
   ]
 }

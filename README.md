@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-16-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-9-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-7-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
+  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-16-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-9-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-8-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
 </p>
 
 ---
@@ -32,7 +32,7 @@ This repository is a curated record of those contributions. Each file is an exac
 | Templates merged upstream | **16** |
 | Critical / High / Medium severity | 9 / 5 / 2 |
 | CVE years covered | 2010–2026 |
-| Pull requests in review | 7 |
+| Pull requests in review | 8 |
 
 ## Templates
 
@@ -68,6 +68,7 @@ Submitted upstream and awaiting maintainer review.
 | [#18164](https://github.com/projectdiscovery/nuclei-templates/pull/18164) | CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass | 2026-11-30 |
 | [#18346](https://github.com/projectdiscovery/nuclei-templates/pull/18346) | CVE-2026-146604 - CRMEB 4.4.2-6.0.0 Unauthenticated SQL Injection | 2026-12-09 |
 | [#18370](https://github.com/projectdiscovery/nuclei-templates/pull/18370) | CVE-2026-147791 - OpenL Studio < 7.0.0 Unauthenticated EL Injection RCE | 2026-12-10 |
+| [#18371](https://github.com/projectdiscovery/nuclei-templates/pull/18371) | CVE-2026-146603 - CRMEB 4.4.2-6.0.0 Customer Service Login Authentication Bypass | 2026-12-10 |
 
 ## Usage
 
@@ -101,4 +102,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-10 06:10 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-10 08:38 UTC</sub></p>
