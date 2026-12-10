@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 09:31 UTC",
+  "generated": "2026-12-10 06:10 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -411,6 +411,14 @@
       "opened": "2026-12-09",
       "closed": null,
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18346"
+    },
+    {
+      "number": 18370,
+      "title": "Add CVE-2026-147791 - OpenL Studio < 7.0.0 Unauthenticated EL Injection RCE",
+      "state": "open",
+      "opened": "2026-12-10",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18370"
     }
   ]
 }
