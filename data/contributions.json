@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 10:47 UTC",
+  "generated": "2026-12-14 03:05 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -241,6 +241,36 @@
       "submitted": "2026-11-16",
       "merged": "2026-12-02",
       "path": "templates/2026/2026-12-02/CVE-2026-59822.yaml"
+    },
+    {
+      "id": "CVE-2023-28434",
+      "name": "Minio - Broken Access Control",
+      "author": "Securin",
+      "severity": "high",
+      "cvss": 8.8,
+      "cwe": "CWE-269",
+      "vendor": "minio",
+      "product": "minio",
+      "upstream_path": "http/cves/2023/CVE-2023-28434.yaml",
+      "pr": 18164,
+      "submitted": "2026-11-30",
+      "merged": "2026-12-12",
+      "path": "templates/2026/2026-12-12/CVE-2023-28434.yaml"
+    },
+    {
+      "id": "CVE-2026-146603",
+      "name": "CRMEB 4.4.2-6.0.0 - Customer Service Login Authentication Bypass",
+      "author": "Securin",
+      "severity": "high",
+      "cvss": 8.2,
+      "cwe": "CWE-287",
+      "vendor": "crmeb",
+      "product": "crmeb",
+      "upstream_path": "http/cves/2026/CVE-2026-146603.yaml",
+      "pr": 18371,
+      "submitted": "2026-12-10",
+      "merged": "2026-12-12",
+      "path": "templates/2026/2026-12-12/CVE-2026-146603.yaml"
     }
   ],
   "pull_requests": [
@@ -391,9 +421,9 @@
     {
       "number": 18164,
       "title": "Add CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-11-30",
-      "closed": null,
+      "closed": "2026-12-12",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18164"
     },
     {
@@ -423,9 +453,9 @@
     {
       "number": 18371,
       "title": "Add CVE-2026-146603 - CRMEB 4.4.2-6.0.0 Customer Service Login Authentication Bypass",
-      "state": "open",
+      "state": "merged",
       "opened": "2026-12-10",
-      "closed": null,
+      "closed": "2026-12-12",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18371"
     }
   ]

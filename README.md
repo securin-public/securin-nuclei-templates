@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-16-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-9-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-8-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
+  <a href="#templates"><img alt="templates merged" src="https://img.shields.io/badge/templates%20merged-18-7F30FF?style=flat-square"></a> <img alt="critical" src="https://img.shields.io/badge/critical-9-8B0000?style=flat-square"> <a href="#in-review"><img alt="in review" src="https://img.shields.io/badge/in%20review-6-9C66FF?style=flat-square"></a> <a href="https://github.com/projectdiscovery/nuclei-templates"><img alt="upstream" src="https://img.shields.io/badge/upstream-nuclei--templates-181717?style=flat-square"></a> <a href="https://www.securin.io"><img alt="website" src="https://img.shields.io/badge/website-securin.io-7F30FF?style=flat-square"></a>
 </p>
 
 ---
@@ -29,15 +29,17 @@ This repository is a curated record of those contributions. Each file is an exac
 
 | Metric | Value |
 |---|---|
-| Templates merged upstream | **16** |
-| Critical / High / Medium severity | 9 / 5 / 2 |
+| Templates merged upstream | **18** |
+| Critical / High / Medium severity | 9 / 7 / 2 |
 | CVE years covered | 2010–2026 |
-| Pull requests in review | 8 |
+| Pull requests in review | 6 |
 
 ## Templates
 
 | CVE | Title | Severity | CVSS | Merged | Upstream PR |
 |---|---|---|---|---|---|
+| [**CVE-2026-146603**](templates/2026/2026-12-12/CVE-2026-146603.yaml) | CRMEB 4.4.2-6.0.0 - Customer Service Login Authentication Bypass | ![high](https://img.shields.io/badge/-high-E05D44?style=flat-square) | 8.2 | 2026-12-12 | [#18371](https://github.com/projectdiscovery/nuclei-templates/pull/18371) |
+| [**CVE-2023-28434**](templates/2026/2026-12-12/CVE-2023-28434.yaml) | Minio - Broken Access Control | ![high](https://img.shields.io/badge/-high-E05D44?style=flat-square) | 8.8 | 2026-12-12 | [#18164](https://github.com/projectdiscovery/nuclei-templates/pull/18164) |
 | [**CVE-2026-59822**](templates/2026/2026-12-02/CVE-2026-59822.yaml) | LiteLLM < 1.84.0 - MCP Authentication Bypass | ![high](https://img.shields.io/badge/-high-E05D44?style=flat-square) | 8.2 | 2026-12-02 | [#17861](https://github.com/projectdiscovery/nuclei-templates/pull/17861) |
 | [**CVE-2018-5430**](templates/2026/2026-12-02/CVE-2018-5430.yaml) | TIBCO JasperReports Server <= 6.4.2 - Authenticated Local File Inclusion | ![high](https://img.shields.io/badge/-high-E05D44?style=flat-square) | 7.7 | 2026-12-02 | [#18163](https://github.com/projectdiscovery/nuclei-templates/pull/18163) |
 | [**CVE-2018-14667**](templates/2026/2026-12-02/CVE-2018-14667.yaml) | RichFaces 3.1.0-3.3.4 - Expression Language Injection (Remote Code Execution) | ![critical](https://img.shields.io/badge/-critical-8B0000?style=flat-square) | 9.8 | 2026-12-02 | [#18166](https://github.com/projectdiscovery/nuclei-templates/pull/18166) |
@@ -65,10 +67,8 @@ Submitted upstream and awaiting maintainer review.
 | [#17966](https://github.com/projectdiscovery/nuclei-templates/pull/17966) | CVE-2018-14847 - MikroTik RouterOS <= 6.42 - WinBox Unauthenticated Directory Traversal | 2026-11-19 |
 | [#18048](https://github.com/projectdiscovery/nuclei-templates/pull/18048) | CVE-2019-1003029 - Jenkins Script Security Plugin <=1.53 - Sandbox Bypass via Script Instantiation | 2026-11-23 |
 | [#18162](https://github.com/projectdiscovery/nuclei-templates/pull/18162) | CVE-2017-16651 - Roundcube Webmail < 1.3.3 - Authenticated Arbitrary File Disclosure | 2026-11-30 |
-| [#18164](https://github.com/projectdiscovery/nuclei-templates/pull/18164) | CVE-2023-28434 - MinIO <RELEASE.2023-03-20T20-16-18Z - Security Feature Bypass | 2026-11-30 |
 | [#18346](https://github.com/projectdiscovery/nuclei-templates/pull/18346) | CVE-2026-146604 - CRMEB 4.4.2-6.0.0 Unauthenticated SQL Injection | 2026-12-09 |
 | [#18370](https://github.com/projectdiscovery/nuclei-templates/pull/18370) | CVE-2026-147791 - OpenL Studio < 7.0.0 - Unauthenticated Remote Code Execution via EL Injection | 2026-12-10 |
-| [#18371](https://github.com/projectdiscovery/nuclei-templates/pull/18371) | CVE-2026-146603 - CRMEB 4.4.2-6.0.0 Customer Service Login Authentication Bypass | 2026-12-10 |
 
 ## Usage
 
@@ -102,4 +102,4 @@ Templates are distributed under the [MIT License](LICENSE), as published in [`pr
 
 ---
 
-<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-10 10:47 UTC</sub></p>
+<p align="center"><sub>Maintained by <a href="https://www.securin.io">Securin</a> · Last synced 2026-12-14 03:05 UTC</sub></p>
