@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 03:05 UTC",
+  "generated": "2026-12-14 04:08 UTC",
   "upstream": "projectdiscovery/nuclei-templates",
   "templates": [
     {
@@ -457,6 +457,14 @@
       "opened": "2026-12-10",
       "closed": "2026-12-12",
       "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18371"
+    },
+    {
+      "number": 18429,
+      "title": "CVE-2020-8816 - Pi-hole AdminLTE <= 4.3.2 Authenticated Remote Code Execution",
+      "state": "open",
+      "opened": "2026-12-14",
+      "closed": null,
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18429"
     }
   ]
 }
